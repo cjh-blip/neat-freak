@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> 本仓已归档，内容合并到 **[cjh-agent-skills](https://github.com/cjh-blip/cjh-agent-skills)**（见 `skills/neat-freak/`）。
+> 这里保留完整提交历史，只读。
+
 # neat-freak
 
 Knowledge and Governance Closeout skill（洁癖收尾）。
